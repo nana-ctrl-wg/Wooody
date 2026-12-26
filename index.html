@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MOOD — уютное пространство о котиках, путешествиях и музыке.">
+  <title>MOOD — a little world of inspiration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header" id="home">
+    <div class="header__inner container">
+      <a class="logo" href="#home" aria-label="MOOD — на главную">
+        <span class="logo__icon" aria-hidden="true">♡</span>
+        <span class="logo__text">MOOD</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a class="nav__link nav__link--active" href="#home">Главная</a>
+        <a class="nav__link" href="#about">О нас</a>
+        <a class="nav__link" href="#travel">Путешествия</a>
+        <a class="nav__link" href="#music">Музыка</a>
+        <a class="nav__link" href="#gallery">Галерея</a>
+      </nav>
+      <a class="header__favorite" href="#gallery" aria-label="Избранное">♡</a>
+      <button class="header__menu" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__image" role="img" aria-label="Уютный котик рядом с виниловым проигрывателем"></div>
+      <div class="hero__shade"></div>
+      <div class="hero__content container">
+        <p class="hero__eyebrow">a little world of inspiration</p>
+        <h1 class="hero__title">Котики. Путешествия.<br>Музыка. И немного <em>магии</em>.</h1>
+        <p class="hero__text">Место, где собираются маленькие радости<br class="hero__break"> и большие вдохновения.</p>
+        <a class="button button--light" href="#about">Погрузиться <span aria-hidden="true">→</span></a>
+      </div>
+      <span class="hero__spark hero__spark--one" aria-hidden="true">✧</span>
+      <span class="hero__spark hero__spark--two" aria-hidden="true">♡</span>
+    </section>
+
+    <section class="intro section container" id="about">
+      <div class="intro__copy">
+        <p class="section__eyebrow">немного о нас</p>
+        <h2 class="section__title">Один мир —<br><em>много настроений</em></h2>
+        <p class="intro__text">MOOD — это место, где встречаются уютные плейлисты, вдохновляющие путешествия и милые котики. Здесь можно отвлечься от суеты, найти идею для выходных или просто немного помечтать.</p>
+        <a class="text-link" href="#directions">Узнать больше <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="intro__photo">
+        <img src="img/about-travel.webp" alt="Вид из окна самолёта на облака">
+        <span class="intro__photo-note">collect moments, not things ♡</span>
+      </div>
+      <div class="intro__quote">
+        <span class="intro__quote-mark">“</span>
+        <p>Иногда счастье — это билет в новое место, любимая песня и кот рядом.</p>
+        <span class="intro__quote-sign">— mood diary</span>
+      </div>
+    </section>
+
+    <section class="directions section container" id="directions">
+      <div class="section__heading">
+        <div>
+          <p class="section__eyebrow">выбирай своё настроение</p>
+          <h2 class="section__title">Наши направления</h2>
+        </div>
+        <p class="section__side-note">три маленькие вселенные<br>в одном месте ✦</p>
+      </div>
+      <div class="direction-grid">
+        <article class="direction-card direction-card--music" id="music">
+          <img class="direction-card__image" src="img/music.webp" alt="Наушники и музыка">
+          <div class="direction-card__content">
+            <span class="direction-card__number">01 / SOUND</span>
+            <span class="direction-card__icon" aria-hidden="true">♫</span>
+            <h3 class="direction-card__title">Музыка</h3>
+            <p class="direction-card__text">Плейлисты для долгих прогулок, тихих вечеров и новых впечатлений.</p>
+            <a class="direction-card__link" href="#gallery" aria-label="Перейти к музыкальной галерее">↗</a>
+          </div>
+        </article>
+        <article class="direction-card direction-card--travel" id="travel">
+          <img class="direction-card__image" src="img/travel.webp" alt="Красивый вид на побережье">
+          <div class="direction-card__content">
+            <span class="direction-card__number">02 / PLACES</span>
+            <span class="direction-card__icon" aria-hidden="true">✈</span>
+            <h3 class="direction-card__title">Путешествия</h3>
+            <p class="direction-card__text">Идеи маршрутов, красивые места и вдохновение сорваться в путь.</p>
+            <a class="direction-card__link" href="#gallery" aria-label="Перейти к галерее путешествий">↗</a>
+          </div>
+        </article>
+        <article class="direction-card direction-card--cats">
+          <img class="direction-card__image" src="img/cats.webp" alt="Милый пушистый кот">
+          <div class="direction-card__content">
+            <span class="direction-card__number">03 / CATS</span>
+            <span class="direction-card__icon" aria-hidden="true">⌁</span>
+            <h3 class="direction-card__title">Котики</h3>
+            <p class="direction-card__text">Порция нежности, забавные истории и напоминание чаще отдыхать.</p>
+            <a class="direction-card__link" href="#gallery" aria-label="Перейти к фотографиям котиков">↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery section container" id="gallery">
+      <div class="section__heading gallery__heading">
+        <div>
+          <p class="section__eyebrow">сохраняй моменты</p>
+          <h2 class="section__title">Галерея настроения</h2>
+        </div>
+        <span class="gallery__caption">little things, big feelings ♡</span>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-item gallery-item--tall">
+          <img src="img/gallery-cat.webp" alt="Котик отдыхает на мягком пледе">
+          <figcaption>slow mornings</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="img/gallery-flight.webp" alt="Крыло самолёта над облаками">
+          <figcaption>somewhere new</figcaption>
+        </figure>
+        <figure class="gallery-item gallery-item--wide">
+          <img src="img/gallery-vinyl.webp" alt="Виниловая пластинка">
+          <figcaption>on repeat</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="img/gallery-city.webp" alt="Улицы Парижа на закате">
+          <figcaption>city lights</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div class="newsletter__inner container">
+        <div>
+          <p class="section__eyebrow">письма с настроением</p>
+          <h2 class="newsletter__title">Немного вдохновения<br>в твоей почте</h2>
+          <p class="newsletter__text">Новые плейлисты, места и милые находки.</p>
+        </div>
+        <form class="newsletter__form">
+          <label class="newsletter__label" for="email">Твой e-mail</label>
+          <div class="newsletter__field">
+            <input class="newsletter__input" id="email" type="email" placeholder="hello@example.com" required>
+            <button class="newsletter__button" type="submit" aria-label="Подписаться">→</button>
+          </div>
+          <p class="newsletter__message" aria-live="polite">Никакого спама — только хорошие vibes.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner container">
+      <a class="logo logo--footer" href="#home">
+        <span class="logo__icon" aria-hidden="true">♡</span>
+        <span class="logo__text">MOOD</span>
+      </a>
+      <p class="footer__tagline">a little world of inspiration</p>
+      <div class="footer__socials" aria-label="Социальные сети">
+        <a href="#home" aria-label="Telegram">tg</a>
+        <a href="#home" aria-label="Pinterest">p</a>
+        <a href="#home" aria-label="Instagram">ig</a>
+      </div>
+      <p class="footer__copy">© 2026 MOOD. Сделано с любовью ♡</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
